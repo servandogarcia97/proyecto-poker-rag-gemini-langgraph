@@ -1,0 +1,43 @@
+Titulo: CMT.3 EV: Valor Esperado
+URL: https://formapoker.com/cursos-gratuitos/matematicas-poker-conceptos/ev-valor-esperado/
+Fuente: FormaPoker - Contenido gratuito principiante Spins
+
+es el
+valor esperado
+de un movimiento. Es decir, la
+rentabilidad
+que esperamos obtener al hacer dicho movimiento. Este concepto nos sirve para tomar
+decisiones
+, bien ejecutando el movimiento cuando es rentable o descartándolo cuando hay otra opción mejor.
+Para calcularlo debemos sumar el dinero que ganamos cuando el rival abandona
+(FE)
+, al que ganamos cuando vamos al showdown
+(SE)
+y restarle el coste del movimiento
+EV = FE + SE –
+Imaginemos que decidimos farolear un proyecto en turn. Hemos estimado, que para un tamaño de medio bote, tenemos un 20% de equity,
+Eq(C)
+, cuando el rival nos paga y un porcentaje de fold,
+F(%)
+, del 40%. En este caso tenemos un bote,
+P(i)
+de 100€ por lo que nuestra apuesta será de 50€, cantidad que constituye el coste,
+,  del movimiento.
+EV = FE + SE –
+= F(%) * P(F) = 40% * 150 =
+F(%) = 40%
+P(F) = P(i) + B = 100 + 50 = 150
+= C(%) * P(C) * EQ(C)= 60% * 200 * 20% =
+C(%) = 100 – F(%) = 100 – 40 = 60%
+P(C) = P(i) + B*2 = 100 + 50*2 = 200
+EQ(C) = 20%
+= B =
+EV = FE + SE –
+C = 60 + 24 – 50 = +34
+Índice de videos
+Calculadora de EV y PME
+¿Te ha gustado el artículo? Compártelo
+Facebook
+Instagram
+Twitter / X
+Copiar enlace

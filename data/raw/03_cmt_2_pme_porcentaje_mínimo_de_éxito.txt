@@ -1,0 +1,59 @@
+Titulo: CMT.2 PME: Porcentaje Mínimo de Éxito
+URL: https://formapoker.com/cursos-gratuitos/matematicas-poker-conceptos/como-calcular-pme/
+Fuente: FormaPoker - Contenido gratuito principiante Spins
+
+Todo buen jugador de poker debe dominar el concepto de
+o Porcentaje Mínimo de Éxito. Este concepto nos pernite
+determina
+r si un
+movimiento
+es o no
+rentable
+¿Alguna vez has faroleado sin conocer la rentabilidad de tu apuesta? ¿En alguna ocasión has igualado desconociendo tu probabilidad de ganar?
+Si respondes afirmativamente a alguna de las preguntas estás
+perdiendo mucho dinero
+. Probablemente no eres consciente de ello. Por dicho motivo y para hacerte una idea de cuánto, debes preguntarte cómo de a menudo ocurren estas situaciones.
+Esto no volverá a pasarte una vez comprendas el concepto de
+Porcentaje Mínimo de Éxito
+. Tras dominar el concepto serás capaz de determinar rápida y sencillamente si un movimiento es rentable. Así podrás elegir con criterio si farolear o rendirte, si igualar la apuesta de tu rival o abandonar.
+No tomes más descisiones a ciegas. Aplica la lógica y esta sencilla matemática para ganar más dinero.
+En el siguiente
+vídeo
+, Miguel, nos explica detalladamente qué es el PME, para qué sirve y cómo se calcula. También puedes continuar leyendo el artículo con toda la información.
+Índice de videos
+¿Qué es el Porcentaje Mínimo de Éxito en el Poker?
+Calculando el PME o Porcentaje Mínimo de Éxito
+El PME se calcula dividiendo la cantidad a invertir entre el beneficio. Así obtenemos el porcentaje mínimo que debemos ganar para que nuestro movimiento sea rentable.
+PME=Coste/Beneficio
+Calculando el PME de un Farol
+Imaginemos que queremos robar el bote faroleando. El
+coste
+será nuestra
+apuesta
+y el
+beneficio
+será la suma de nuestra
+apuesta
+más el
+bote
+Supongamos que el bote tiene 100€ y decidimos apostar de 50€. De modo que invertiremos 50€ y, cuando el rival abandone, ganaremos los 100€ del bote más los 50€ que hemos apostado.
+PME=Coste/Beneficio
+Coste=Apuesta=50€
+Beneficio=Bote+Apuesta=100+50=150€
+PME=50/150=33%
+El PME será 50€ de inversión divididos entre 150€ de benefico, es decir, 33%. Necesitaremos que el rival abandone más de un 33% de las veces para que el movimiento sea rentable.
+Calculando el PME de un Call
+Ahora estamos en la posición opuesta enfrentándonos a una apuesta de 50€ con un bote de 100€.
+En esta situación debemos invertir 50€ para ganar un bote que tendrá los 100€ iniciales, más la apuesta de nuestro rival de 50€, más nuestra igualada de otros 50€. Todo ello suma 200€, es decir deberemos invertir 50€ para ganar 200€.
+PME=Coste/Beneficio
+Coste=Apuesta=50€
+Bote=100€
+Beneficio=2*Apuesta+Bote=2*50+100=100+100=200€
+PME=50/200=25%
+Por este motivo necesitaremos ganar más de un 25% de las veces una vez paguemos.
+Calculadora de EV y PME
+¿Te ha gustado el artículo? Compártelo
+Facebook
+Instagram
+Twitter / X
+Copiar enlace

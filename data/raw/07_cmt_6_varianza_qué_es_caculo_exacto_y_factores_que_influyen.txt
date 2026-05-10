@@ -1,0 +1,32 @@
+Titulo: CMT.6 Varianza: Qué es, caculo exacto y factores que influyen
+URL: https://formapoker.com/cursos-gratuitos/matematicas-poker-conceptos/que-es-varianza-causas-factores/
+Fuente: FormaPoker - Contenido gratuito principiante Spins
+
+La varianza es un concepto estadístico que normalmente no se aplica adecuadamente al poker. En este vídeo, aprenderás qué es la varianza desde un punto de vista estadístico. También explicaremos que relación tiene este concepto con el póker:
+Definiciones:
+Desviación típica
+medida para cuantificar la variación o dispersión de un conjunto de datos numéricos.
+Variancia
+: esperanza del cuadrado de la desviación de una variable aleatoria respecto a su media.
+Índice de videos
+Factores que introducen varianza:
+Distribución de cartas -> AA vs 72o
+Distribución de runouts
+Tenemos AhAc y el Flop es 8d7d6d à Turn/River
+Tenemos 22 en AKT y el Turn es un 2
+Distribución de set-ups -> AA vs KK
+Tipo de Bote -> SRP, 3BP, 4BP -> Botes grandes mayor varianza
+Oponentes y estilo de juego
+Estilo de juego de Hero
+El EV en la gráfica de póker:
+All-In Adj: ajustado al all-in
+Bote=200€
+Equity=55%
+Coste=100€
+All-In Adj=Equity*Bote-Coste
+All-In Adj=200*55%-100=10
+¿Te ha gustado el artículo? Compártelo
+Facebook
+Instagram
+Twitter / X
+Copiar enlace

@@ -1,0 +1,38 @@
+Titulo: CMT.5 SPR: Stack to Pot Ratio
+URL: https://formapoker.com/cursos-gratuitos/matematicas-poker-conceptos/spr-stack-to-pot-ratio/
+Fuente: FormaPoker - Contenido gratuito principiante Spins
+
+Qué es el
+SPR: Stack to Pot Ratio
+, para qué sirve, cómo se calcula y por qué es importante en el poker son algunas de las preguntas que responderemos en este artículo.
+¿Alguna vez has llegado al river con una mano fuerte y te has dado cuenta de que tenías que overbetear para ir allin? En esta situación dejamos un fácil fold a nuestro oponente con las manos medias o bien apostamos no allin y perdemos valor. Probablemente esto no habría ocurrido si conociéramos el concepto de SPR efectivo.
+Una vez dominemos el concepto de SPR efectivo podemos calcular qué tamaños de apuesta utilizar si queremos acabar nuestra mano allin, ya sea para meter la máxima presión con un farol o para sacar el máximo valor de nuestras manos fuertes. Así mismo conocer el SPR también nos ayuda a estimar el coste relativo que va a tener stackear una mano y comprometernos o no con el bote.
+SPR efectivo
+, del inglés,
+effective Stack to Pot Ratio
+es la relación entre el tamaño del
+stack
+y el tamaño del
+bote
+. Para calcularlo basta con sencillamente dividir el
+stack
+entre el
+bote
+. Por ejemplo, si el bote tiene 10€ y nuestro stack es de 100€, el SPR será de 10.
+SPR=stack/bote=100/10=10
+En el siguiente
+vídeo
+Miguel nos explica detalladamente qué es el SPR efectivo, para qué sirve, cómo calcularlo y cómo cambia en diferentes situaciones:
+Índice de videos
+Puedes continuar aprendiendo sobre más
+conceptos base
+y las
+matemáticas del poker
+. Para no perderte ningún vídeo
+suscríbete a nuestro canal de YouTube
+Si tienes cualquier pregunta sobre este concepto no dudes en dejárnosla en los comentarios o en el foro, estaremos encantados de ayudarte.
+¿Te ha gustado el artículo? Compártelo
+Facebook
+Instagram
+Twitter / X
+Copiar enlace

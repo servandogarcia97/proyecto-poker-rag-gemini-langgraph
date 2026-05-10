@@ -1,0 +1,11 @@
+langchain
+langchain-google-genai
+langchain-chroma
+langgraph
+chromadb
+pypdf
+python-dotenv
+requests
+beautifulsoup4
+lxml
+langchain-text-splitters

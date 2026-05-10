@@ -1,0 +1,36 @@
+Titulo: CMT.4 Apuestas Implícitas
+URL: https://formapoker.com/cursos-gratuitos/matematicas-poker-conceptos/que-son-apuestas-implicitas/
+Fuente: FormaPoker - Contenido gratuito principiante Spins
+
+Las implícitas son
+apuestas
+que pueden entrar en las calles sucesivas. Estimándolas podemos tomar
+mejores
+decisiones
+y hacer movimientos aparentemente
+fuera de
+odds.
+¿Cómo calcularlas?
+EV = FE + SE – C
+EV(T+R) = EV(T) + EV(R) * EQ(C)
+EV(T) = FE(T) + SE(T) – C(T) EV(R) = FE(R) + SE(R) – C(R)
+EV(T+R) = FE(T) + SE(T) – C(T) + {FE(R) + SE(R) – C(R)} * EQ(C)
+Implícitas positivas:
+Proyecto a las Nuts
+Tenemos posición
+Rango del rival es muy fuerte
+Suficiente Stack por detrás
+Mano escondida
+Implícitas negativas:
+Proyecto no es a las Nuts
+Estamos sin posición
+Rango del rival no es tan fuerte
+Poco Stack por detrás
+Mano evidente
+Índice de videos
+Calculadora de Implícitas
+¿Te ha gustado el artículo? Compártelo
+Facebook
+Instagram
+Twitter / X
+Copiar enlace

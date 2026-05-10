@@ -1,0 +1,167 @@
+Titulo: CMT.1 Outs y Equity: Probabilidad de Ganar
+URL: https://formapoker.com/cursos-gratuitos/matematicas-poker-conceptos/que-es-outs-equity-probabilidad-ganar/
+Fuente: FormaPoker - Contenido gratuito principiante Spins
+
+CMT.1 Outs y Equity: Probabilidad de Ganar
+En este nivel aprenderemos cómo calcular nuestra probabilidad de ganar o equity.
+Vídeo Outs y Equity
+Resumen Equity y Outs
+En esta lección aprenderemos qué son las outs y la equity y cómo podemos calcular nuestras probabilidad de ganar.
+Outs y Equity
+Outs
+son las
+cartas
+por salir que convierten a una mano perdedora en
+ganadora
+Equity
+es la
+probabilidad
+que tiene un jugador de
+ganar
+la mano.
+Cómo calcular la equity
+Para calcular la
+equity
+debemos
+dividir
+nuestras
+outs
+entre
+cartas
+que quedan por salir. De forma sencilla bastaría con multiplicar nuestras outs por 2 si queremos calcular nuestra equity de flop a turn o de turn a river, o multiplicar nuestras outs por 4 si queremos calcular la probabilidad de flop a river:
+Eq(F/T)=Eq(T/R)=Outs*2 ; Eq(F/R)=Outs*4
+En cualquier caso, veamos de donde viene esta simplificación.
+Empezaremos calculando la equity a 1 calle, es decir, de flop a turn o de turn a river:
+Equity=Outs/Cartas*100
+cartas
+que quedan por salir en
+flop
+La baraja tiene 52 cartas, menos las 2 de nuestra mano y las 3 comunitarias del flop. Cartas(Flop)=52-3-2=47
+cartas
+que quedan por salir en
+turn
+La baraja tiene 52 cartas, menos las 2 de nuestra mano y las 4 comunitarias del flop y el turn. Cartas(Turn)=52-4-2=46
+Para calcular la equity a 1 calle, del flop al turn «Eq(F/T)» o del turn al river «Eq(T/R)» simplemente completaríamos la fórmula anterior con las cartas que queden por salir:
+Eq(F/T)
+=Outs/CartasF=
+Outs/47
+Eq(T/R)
+=Outs/CartasT=
+Outs/46
+Podemos simplificar esta fórmula si redondeamos estas 47 y 46 cartas que quedan por salir a 50, para calcular el equity deberíamos utilizar la siguiente fórmula:
+Equity=Outs/50*100 = Equity=Outs*100/50 =
+Equity=Outs*2
+Para calcular la equity del flop al river «Eq(F/R)» deberemos calcular la probabilidad de ligar de flop a turn y para las veces que no liguemos añadir la equity de turn a river:
+Eq(F/R) = Eq(F/T) + Eq(T/R) * (1-Eq(F/T))
+Eq(F/R) = Outs/CartasF + Outs/CartasT * (1-Outs/CartasF)
+La regla del 2 y del 4
+De forma análoga podemos simplificar esta fórmula multiplicando nuestras outs por 4 y nos dará un resultado bastante aproximado:
+Eq(F/R)=Outs*4
+Fórmula simplificada: regla del 2 y del 4
+Eq(1C)=Outs*2 ; Eq(2C)=Outs*4
+Calculadora de equity
+También puedes usar nuestra calculadora de equity:
+Matemáticas y Poker
+CMT.1 Outs y Equity: Probabilidad de Ganar
+CMT.2 PME: Porcentaje Mínimo de Éxito
+CMT.3 EV: Valor Esperado
+CMT.4 Apuestas Implícitas
+CMT.5 SPR: Stack to Pot Ratio
+CMT.6 Varianza: Qué es, caculo exacto y factores que influyen
+CMT.7 Calculadora de FormaPoker
+Planes
+MICRO STAKES
+Hasta nl5
+🎞️+50 vídeos
+Discord público
+Principiante
+Teoría
+Principiante
+Sesiones micros
+Preflop GTO
+Matemáticas
+Metodología y bases
+Postflop principiante
+Reviews, BBDDs y HUDs
+árboles GTO+
+ACCEDER GRATIS
+LOW STAKES
+Hasta nl10
+🎞️+200 vídeos
+Discord privado
+Avanzado
+Teoría
+Avanzado
+Sesiones
+nl50
+Preflop GTO
+nl100
+Mental Game
+Fishes y MWP
+Flopzilla SRP+3BP
+Fundamentos
+€/mes
+CONTENIDOS
+Incluye membresías inferiores.
+SMALL STAKES
+Hasta nl50
+🎞️+300 vídeos
+Discord privado
+Profesional
+Teoría
+Profesional
+Estructura
+GTO+
+: perfiles
++1.800
+árboles
+Pio/GTO+
+€/mes
+CONTENIDOS
+Incluye membresías inferiores.
+MID STAKES
+Hasta nl200
+🎞️+400 vídeos
+Discord privado
+Fundamentos
+Donk bets
+Sesiones
+nl500
+Preflop GTO
+nl1k
+Preflop Node-Locks
+: perfiles y spots
+Mid-Stakes
+(75 vídeos)
++10.000
+árboles
+Pio/GTO+
+€/mes
+CONTENIDOS
+Incluye membresías inferiores.
+HIGH STAKES
+Hasta nl1k
+🎞️+600 vídeos
+Discord privado
+Fundamentos
+Donk bets
+Sesiones
+nl500+
+Preflop GTO
+nl1k
+Preflop Node-Locks
+: perfiles y spots
+High-Stakes
++200 vídeos*
++20.000
+árboles
+Pio/GTO+
+€/mes
+CONTENIDOS
+Incluye membresías inferiores.
+*Incluye vídeos de MS
+¿Te ha gustado el artículo? Compártelo
+Facebook
+Instagram
+Twitter / X
+Copiar enlace
